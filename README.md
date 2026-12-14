@@ -1,7 +1,9 @@
-# Giovanni Guidi | CV
+# Giovanni Guidi
 
-[Open the CV](https://gioguidi.github.io/cv/giovanni-guidi-cv.pdf)
+**[View my CV (PDF)](https://gioguidi.github.io/cv/giovanni-guidi-cv.pdf)** · [LinkedIn](https://www.linkedin.com/in/giovanniguidi18/)
 
-The short link <https://gioguidi.github.io/cv/> opens the same PDF.
+I’m an MBA candidate at **Columbia Business School** (Class of 2028) with a background in computer engineering.
 
-To publish an updated version, replace `giovanni-guidi-cv.pdf` and push to `main`. GitHub Pages publishes from the repository root. Keep the filename unchanged so existing links continue to work.
+At **BCG** in Milan, I helped clients evaluate acquisitions and plan how to integrate their IT systems. At **Salesforce** in Madrid, I redesigned the annual planning process for a global sales team of about 15,000 people.
+
+<!-- To update the CV, replace giovanni-guidi-cv.pdf on main. Keep the filename so the direct link and https://gioguidi.github.io/cv/ continue to work. -->
